@@ -1,0 +1,62 @@
+/* CSS Document */
+
+body{
+	background-color: #1f1f1f;
+}
+
+.link:link{
+	color: orange;
+}
+
+.link:visited{
+	color: green;
+}
+
+.text-container{
+	display: flex;
+    align-items: flex-start;
+   	gap: 40px;
+    padding: 20px;
+}
+
+/* Left text column */
+.body-text {
+    flex: 1;
+}
+
+.gallery{
+	flex: 1;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-start;
+}
+
+.gallery-item {
+  margin: 5px;
+  border: 1px solid white;
+  width: 250px;
+}
+
+.gallery-item:hover {
+  border: 1px solid orange;
+}
+
+
+.gallery-item img{
+	width: 100%;
+	display: block;
+}
+
+.gif-container{
+	text-align: center;
+    padding: 20px;
+}
+
+.sound-bar{
+	display: flex;
+	justify-content: center;
+}
+
+.main-box{
+	margin: 10px;
+}

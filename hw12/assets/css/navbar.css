@@ -1,0 +1,53 @@
+/* CSS Document */
+
+.navbar{
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #2e2e2e;
+    justify-content: center;
+    border-bottom: 5px solid #1f1f1f;
+}
+		
+.navbar li:not(.logo) a{
+	display: block;
+	color: white;
+	border-color: orange;
+	text-align: center;
+	padding: 14px 20px;
+	text-decoration: none;
+	border-bottom: 2px solid transparent;
+	transition: border-color 0.3s ease, background-color 0.3s ease;
+	}
+		
+.navbar li:not(.logo) a:hover{
+	border-bottom: 2px solid orange;
+	background: linear-gradient(to right, #6666ff, #0099ff, #00ff00, #ff3399, #6666ff); 
+	background-size: 200% auto;
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+	animation: rainbow_animation 0.5s linear infinite;
+}
+		
+.navbar:link, .navbar:visited {
+	padding: 14px 25px;
+	text-align: center;
+	text-decoration: none;
+	display: inline-block;
+}	
+
+@keyframes rainbow_animation {
+	0% { background-position: 0% 0; }
+	100% { background-position: 200% 0; }
+}
+
+.right-link{
+	margin-left: auto;
+}
+
+.logo {
+	border-radius: 50%;
+}
+

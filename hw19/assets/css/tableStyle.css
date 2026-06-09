@@ -1,0 +1,39 @@
+/* CSS Document */
+
+.table{
+	background-color: #2e2e2e;
+	width: 100%;
+	color: white;
+}
+
+.body{
+	background-color: #0000;
+	width: 100;
+}
+
+.header h2{
+	background-color: #2e2e2e;
+	text-color: orange;
+	width: 100%;
+	border-bottom: 1px solid orange;
+	line-height: 0.1em;
+	margin: 10px 0 20px;
+}
+
+.header h2 span{
+	background: #2e2e2e;
+	padding:0 10px;
+}
+
+.banner{
+	border-bottom: 2px solid orange;
+}
+
+.banner h1{
+	text-align: center;
+}
+
+.image-table{
+	width: 100%
+}
+
